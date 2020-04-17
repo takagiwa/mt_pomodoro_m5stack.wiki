@@ -29,3 +29,6 @@ Matrix は MEMS しかない。
 
 なので、3ボタンまたはMEMSで3方向の指示と、後はブザー or LED が最低限あれば良い。
 
+| Type | Button | MEMS | LED | Speaker |
+|------|--------|------|-----|---------|
+| Core Basic | 3 | - | - | Buzzer |
