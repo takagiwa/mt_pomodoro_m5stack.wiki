@@ -31,4 +31,6 @@ Matrix は MEMS しかない。
 
 | Type | Button | MEMS | LED | Speaker |
 |------|--------|------|-----|---------|
-| Core Basic | 3 | - | - | Buzzer |
+| Core Basic | 3 | - | - | x|
+|------|--------|------|-----|---------|
+| Core Gray | 3 | x | - | x |
