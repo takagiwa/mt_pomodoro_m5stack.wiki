@@ -32,5 +32,6 @@ Matrix は MEMS しかない。
 | Type | Button | MEMS | LED | Speaker |
 |------|--------|------|-----|---------|
 | Core Basic | 3 | - | - | x|
-|------|--------|------|-----|---------|
 | Core Gray | 3 | x | - | x |
+| Core Fire | 3 | x | x | x |
+| Core Go/Go Lite | 3 | x | x | x |
