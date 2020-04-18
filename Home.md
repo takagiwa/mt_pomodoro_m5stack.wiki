@@ -27,6 +27,10 @@ M5Stack は M5Core が Basic、Gray、Go、Fire、Go Lite がある模様。M5St
 
 IMU デモだと、寝かせると3個目が1、立てると2個目が1、右に倒すと1個目が-1、左に倒すと1個目が1。
 
+バッテリー残量はここである程度とれる
+
+https://github.com/m5stack/M5Stack/issues/74
+
 define は
 
 * 仕事の時間
